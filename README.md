@@ -23,5 +23,3 @@ I build end-to-end mechatronic and autonomous systems—spanning embedded hardwa
 ### Connect
 - **LinkedIn:** [linkedin.com/in/subesh-shan24](https://www.linkedin.com/in/subesh-shan24/)
 - **Email:** subeshforwork@gmail.com
-- ⚡ Fun fact: ...
--->
