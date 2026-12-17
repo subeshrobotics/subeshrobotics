@@ -5,7 +5,7 @@
 
 Final-year **Master of Engineering (Extension)** candidate in Robotics (sub-major in Cybersecurity Engineering) at the University of Technology Sydney (UTS), and **B.Eng (Hons) Robotics** graduate from UWE Bristol.
 
-I build end-to-end mechatronic and autonomous systems across embedded hardware, real-time control, ROS/ROS 2 perception, signal processing, and applied machine learning. Previously interned in robotics hardware and systems engineering at **Bristol Robotics Laboratory (UK)** and **Molcure Inc. (Tokyo, Japan)**.
+I build end-to-end mechatronic and autonomous systems across embedded hardware, real-time control, ROS/ROS 2 perception, signal processing, and applied machine learning. I previously interned in robotics hardware and systems engineering at **Bristol Robotics Laboratory (UK)** and **Molcure Inc. (Tokyo, Japan)**.
 
 *Open to 2027 robotics, mechatronics, and AI/ML internships and graduate roles.*
 
@@ -24,7 +24,7 @@ Click any project below for demo GIFs, source code, and full technical reports.
 | :--- | :--- | :--- |
 | [**Ankle Exoskeleton Actuation System**](https://github.com/subeshrobotics/ankle-exoskeleton-actuation) | Wearable tendon-driven dual-pulley actuation, HMM gait-phase detection & 2.5 s safety watchdog | ROS&nbsp;Noetic, Raspberry&nbsp;Pi, Dynamixel, BNO055, Fusion&nbsp;360 |
 | [**Automated AGV Tip-Box Refill Mechanism**](https://github.com/subeshrobotics/agv-tip-box-refill-mechanism) | Industrial lab-automation vertical refill subsystem & stepper motion control (Molcure Inc., Tokyo) | Arduino, NEMA&nbsp;17, Fusion&nbsp;360, 3D&nbsp;Printing, ROS |
-| [**Ball-and-Beam Fuzzy vs. PID Control**](https://github.com/subeshrobotics/ball-and-beam-fuzzy-pid) | 100 Hz standalone 7×7 Takagi–Sugeno controller vs. linear benchmark (**58% lower overshoot**, 164 valid trials) | Arduino (C++), Fuzzy Logic, PID, HC-SR04, 3D&nbsp;Printing, MATLAB |
-| [**EEG-Based BCI Signal Classification**](https://github.com/subeshrobotics/eeg-bci-signal-classification) | Single-channel biosignal QC, ML benchmarking & blink detection (**36 recordings**, Python-verified) | MATLAB, Python, BITalino EEG, Welch PSD, Shrinkage LDA |
-| [**Martian Cave Rover Perception**](https://github.com/subeshrobotics/martian-cave-rover-perception) | 3-stage HSV & 3D pinhole perception pipeline integrated with autonomous frontier exploration | ROS&nbsp;2, Nav2, Python, OpenCV, RGB-D, Gazebo, RViz |
-| [**ArUco Deep Learning Detection**](https://github.com/subeshrobotics/aruco-deep-learning-detection) | 100-class CNN transfer-learning benchmark (**99.84% val acc.**) & scene-level localisation (**0.078 RMSE**) | MATLAB, Deep Learning, ResNet-18, YOLOv2 |
+| [**Ball-and-Beam Fuzzy vs. PID Control**](https://github.com/subeshrobotics/ball-and-beam-fuzzy-pid) | 100 Hz standalone 7×7 Takagi–Sugeno controller vs. linear benchmark (**58% lower overshoot**, 164 valid trials) | Arduino&nbsp;(C++), Fuzzy&nbsp;Logic, PID, HC&#8209;SR04, 3D&nbsp;Printing, MATLAB |
+| [**EEG-Based BCI Signal Classification**](https://github.com/subeshrobotics/eeg-bci-signal-classification) | Single-channel biosignal QC, ML benchmarking & blink detection (**36 recordings**, Python-verified) | MATLAB, Python, BITalino&nbsp;EEG, Welch&nbsp;PSD, Shrinkage&nbsp;LDA |
+| [**Martian Cave Rover Perception**](https://github.com/subeshrobotics/martian-cave-rover-perception) | 3-stage HSV & 3D pinhole perception pipeline integrated with autonomous frontier exploration | ROS&nbsp;2, Nav2, Python, OpenCV, RGB&#8209;D, Gazebo, RViz |
+| [**ArUco Deep Learning Detection**](https://github.com/subeshrobotics/aruco-deep-learning-detection) | 100-class CNN transfer-learning benchmark (**99.84% val acc.**) & scene-level localisation (**0.078 RMSE**) | MATLAB, Deep&nbsp;Learning, ResNet&#8209;18, YOLOv2 |
